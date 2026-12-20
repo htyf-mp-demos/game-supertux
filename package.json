@@ -1,0 +1,20 @@
+{
+  "name": "supertux-htyf",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "htyf": "htyf",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "export:wechat": "node tools/export-wechat.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "SuperTux migrated to a Godot 4.7 HTYF mini-game",
+  "dependencies": {
+    "@htyf-mp/cli": "0.7.20",
+    "@htyf-mp/js-sdk": "0.2.28"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

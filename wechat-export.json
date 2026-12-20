@@ -1,0 +1,7 @@
+{
+  "platform": "wechat",
+  "appid": "",
+  "orientation": "landscape",
+  "preset": "微信小游戏",
+  "output": "dist/wechat-anrans"
+}

@@ -1,0 +1,12 @@
+{
+  "htyf": {
+    "type": "game",
+    "name": "supertux",
+    "version": "0.9.1",
+    "appid": "htyfapp6e9ea21c42c352b01d16b4f65e124622",
+    "rotate": "landscape",
+    "appUrlConfig": "https://xxxxx/app.json",
+    "zipUrl": "https://xxxxx/dist.[PLATFORM].dgz",
+    "projectname": "超级企鹅"
+  }
+}
